@@ -1,0 +1,18 @@
+# Python 虚拟环境（如果你在项目里创建了 ml_env）
+ml_env/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# CDS API 密钥（绝对不能上传！）
+.cdsapirc
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
